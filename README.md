@@ -41,4 +41,6 @@ Public Stream Publishing (Optional): Expose any private research chat as a read-
 
 <br />
 
+---
+
 **[Gnosly](https://gnosly.com/)** - Business Intelligence Console and Prediction Algorithms 
