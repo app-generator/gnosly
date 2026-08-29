@@ -1,4 +1,4 @@
-# [Gnosly](https://gnosly.com/) - Business Intelligence Console and Prediction Algorithms
+# [Gnosly](https://gnosly.com/) - Business Intelligence Console
 
 Gnosly is a real-time intelligence and research platform that captures, parses, and synthesizes high-signal information across the web without algorithmic distortion. By combining automated crawlers, a dedicated browser extension, and AI-powered analytical workspaces, Gnosly helps users turn fragmented data streams into structured knowledge.
 
